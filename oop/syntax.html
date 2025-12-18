@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Errors</h1>
+<h2>Syntax Errors</h2>
+
+
+
+<p id="demo"></p>
+
+<script>
+try{
+// This line will fail
+let text =( "John Doe"==="John Doe";
+}
+catch(err){
+console.log(err.name);
+}
+finally{
+// This line will not be executed
+document.getElementById("demo").innerHTML = "finally block";
+}
+
+
+</script>
+
+</body>
+</html>

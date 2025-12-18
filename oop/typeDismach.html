@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+   
+
+
+    <p id="demo"></p>
+
+    <script>
+        let num = 1;
+        try {
+            
+           let result=num/0;
+        } catch (e) {
+            let text = e.name + "<br>" + e.message  ;
+            document.getElementById("demo").innerHTML = text;
+        }
+    </script>
+
+</body>
+
+</html>

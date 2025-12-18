@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>Fake API</title>
+</head>
+<body>
+
+  <button id="load">دریافت دوره‌ها</button>
+  <ul id="courses"></ul>
+
+  <script>
+    const btn = document.getElementById('load');
+    const list = document.getElementById('courses');
+
+    btn.addEventListener('click', () => {
+      fetch('./api.json')
+        .then(res => res.json())
+        .then(data => {
+          list.innerHTML = '';
+
+          data.forEach(course => {
+            const li = document.createElement('li');
+            li.textContent = `${course.title} - ${course.price} تومان`;
+            list.appendChild(li);
+          });
+        });
+    });
+  </script>
+
+</body>
+</html>
